@@ -1,0 +1,8 @@
+vendor/
+*.log
+*.tmp
+*.sqlite
+/.idea
+/.vscode
+/.DS_Store
+
